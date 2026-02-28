@@ -18,5 +18,8 @@
     "license": "ISC",
     "devDependencies": {
         "browser-sync": "^3.0.4"
+    },
+    "dependencies": {
+        "@qdrant/js-client-rest": "^1.17.0"
     }
 }
